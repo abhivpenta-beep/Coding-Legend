@@ -1,0 +1,1417 @@
+to navigate to the read receipts list.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+, 9:26 AM
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+New messages
+
+
+Jump to bottom
+
+
+ 
+
+
+
+
+I did
+lol
+idk
+
+
+
+
+
+
+
+
+
+
+---
+
+
+
+
+---
+
+
+
+
+---
+
+
+
+
+---
+
+
+
+
+
+
+
+
+---
+
+
+
+
+---
+
+
+
+
+---
+
+
+
+
+
+
+Discover more commands
+Explore
+History is on
+
+
+Loading...
+
+
+
+
+
+
+
+
+
+---
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+11 Member
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+document.body.setAttribute('data-theme', 'light');
+(function(){'use strict';var c=window,d=[];c.aft_counter=d;var e=[],f=0;function _recordIsAboveFold(a){if(!c._isLazyImage(a)&&!a.hasAttribute("data-noaft")&&a.src){var b=(c._isVisible||function(){})(c.document,a);a.setAttribute("data-atf",b);b&&(e.indexOf(a)!==-1||d.indexOf(a)!==-1||a.complete||d.push(a),a.hasAttribute("data-iml")&&(a=Number(a.getAttribute("data-iml")),a>f&&(f=a)))}}
+c.initAft=function(){f=0;e=Array.prototype.slice.call(document.getElementsByTagName("img")).filter(function(a){return!!a.getAttribute("data-iml")});[].forEach.call(document.getElementsByTagName("img"),function(a){try{_recordIsAboveFold(a)}catch(b){throw b.message=a.hasAttribute("data-iid")?b.message+"\nrecordIsAboveFold error for defer inlined image":b.message+("\nrecordIsAboveFold error for img element with <src: "+a.src+">"),b;}});if(d.length===0)c.onaft(f);e=[]};}).call(this);
+initAft()window.dynamite_initialFetchesSucceeded =  true ; window.dynamite_successList = 'true, true, true, true, true, true';if (window['_wjdc']) {const wjd = {}; window['_wjdc'](wjd); delete window['_wjdc'];}window.wiz_progress&&window.wiz_progress();window.stopScanForCss&&window.stopScanForCss(); ccTick('bl');this.gbar_=this.gbar_||{};(function(_){var window=this;
+try{
+if(_.Xi){var cj=_.Xi,dj;if(dj=_.M(cj.o,3)){let a=_.Hg(dj);for(let b=0;b<a.length;b++){var ej=a[b];if(_.rh&&ej.dataset)ej.dataset.ogpc="";else{if(/-[a-z]/.test("ogpc"))throw Error("y");ej.setAttribute("data-"+_.oh("ogpc"),"")}}}_.Ri(cj,!!cj.j&&cj.j.v(),!1)};
+}catch(e){_._DumpException(e)}
+try{
+_.fj=function(a){var b=_.je("script",a.ownerDocument);b&&a.setAttribute("nonce",b)};_.gj=function(a,b){a.src=_.he(b);_.fj(a)};_.hj=function(a){if(!a)return null;a=_.M(a,4);var b;a===null||a===void 0?b=null:b=_.ge(a);return b};_.ij=function(a,b){a=_.sb(a.ha,b);return a!=null&&_.Aa(a)||Array.isArray(a)};_.jj=class extends _.R{constructor(a){super(a)}};
+}catch(e){_._DumpException(e)}
+try{
+var lj=function(a,b){a<b?kj(a+1,b):_.hd.log(Error("ba`"+a+"`"+b))},kj=function(a,b){if(mj){let c=_.Le("SCRIPT");c.async=!0;c.type="text/javascript";c.charset="UTF-8";_.gj(c,mj);c.onerror=_.Sb(lj,a,b,c.src);_.Ee("HEAD")[0].appendChild(c)}},nj=class extends _.R{constructor(a){super(a)}};var oj=_.H(_.rd,nj,17)||new nj,pj,mj=(pj=_.H(oj,_.jj,1))?_.hj(pj):null,qj,rj=(qj=_.H(oj,_.jj,2))?_.hj(qj):null,sj=function(){kj(1,2);if(rj){let a=_.Le("LINK");a.setAttribute("type","text/css");a.href=_.he(rj).toString();a.rel="stylesheet";let b=_.je("style",document);b&&a.setAttribute("nonce",b);_.Ee("HEAD")[0].appendChild(a)}};(function(){var a=_.me();if(_.T(a,18))sj();else{let b=_.ue(a,19)||0;window.addEventListener("load",()=>{window.setTimeout(sj,b)})}})();
+}catch(e){_._DumpException(e)}
+})(this.gbar_);
+// Google Inc.
+Chat logo
+Search
+Clear search
+Close search
+Main menu
+Google apps
+Google Account
+Abhi Penta
+abhi.v.penta@gmail.com
+
+
+
+
+
+
+
+
+
+Support
+
+Toggle unread filter
+
+
+
+
+
+
+
+Frequently Used
+
+
+No emoji found.
+Try a different keyword.
+
+
+
+
+
+
+
+No emoji found.
+Try a different keyword.
+
+
+
+
+
+No emoji found.
+Try a different keyword.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Loading…
+{"id": "", "title": "Platform Game - 100 Levels.html", "mimeType": "text\/html"}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Platform Game - 100 Levels</title>
+<meta name="claude:search" content="A browser platformer with 100 levels. Run, jump and shoot enemies that hunt you, collect coins, and defeat a giant boss every fifth level to unlock the flag. Side-scrolling run-and-gun game in the style of classic Mario or Contra with health bars, minions and escalating difficulty. Keyboard controls.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    --page-bg: linear-gradient(#e8eef6, #c3d0e2);
+    --page-text: #14212f;
+    --page-muted: #43566b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --page-bg: linear-gradient(#1b2735, #090a0f);
+      --page-text: #ffffff;
+      --page-muted: rgba(255,255,255,0.6);
+    }
+  }
+  :root[data-theme="dark"] {
+    --page-bg: linear-gradient(#1b2735, #090a0f);
+    --page-text: #ffffff;
+    --page-muted: rgba(255,255,255,0.6);
+  }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  body {
+    background: var(--page-bg);
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--page-text);
+  }
+  #gameWrap {
+    position: relative;
+    width: min(100%, 800px);
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  canvas { display: block; width: 100%; height: auto; }
+  @media (max-width: 560px) {
+    #hud { font-size: 12px; gap: 10px; }
+    #overlay h1 { font-size: 22px; }
+    #overlay p { font-size: 13px; }
+  }
+  #hud {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 16px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+    display: flex;
+    gap: 18px;
+  }
+  #overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 14px;
+    padding: 20px;
+  }
+  #overlay h1 { font-size: 30px; }
+  #overlay p { font-size: 15px; opacity: 0.85; max-width: 470px; line-height: 1.5; }
+  #levelSelectRow { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+  #levelSelectRow input {
+    width: 70px;
+    padding: 6px;
+    border-radius: 4px;
+    border: none;
+    text-align: center;
+    font-size: 14px;
+  }
+  button {
+    padding: 10px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background: #ffcc00;
+    color: #222;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.1s ease;
+  }
+  button:hover { transform: scale(1.05); }
+  footer {
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--page-muted);
+    text-align: center;
+    max-width: 800px;
+  }
+</style>
+</head>
+<body>
+
+<div id="gameWrap">
+  <canvas id="game" width="800" height="450"></canvas>
+  <div id="hud">
+    <div id="levelLabel">Level 1/100</div>
+    <div id="livesLabel">Lives: 3</div>
+    <div id="coinsLabel">Coins: 0</div>
+  </div>
+  <div id="overlay">
+    <h1 id="overlayTitle">Platform Game</h1>
+    <p id="overlayText">100 levels. Every mob hunts you and shoots back, and they get tougher the higher you climb. Every 5th level ends in a giant boss that summons minions. Beat it to unlock the flag. Shoot with F, stomp for big damage, and grab the ♥ drops to heal.</p>
+    <div id="levelSelectRow">
+      <label for="levelSelect">Start at level:</label>
+      <input id="levelSelect" type="number" min="1" max="100" value="1">
+    </div>
+    <button id="overlayBtn">Start Game</button>
+  </div>
+</div>
+<footer>Move: ← → / A D  |  Jump: Space / ↑ / W  |  Shoot: F  |  Reset Level: R  |  Stomping an enemy = 3 damage</footer>
+
+<script>
+(function () {
+  const canvas = document.getElementById('game');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+
+  const overlay = document.getElementById('overlay');
+  const overlayTitle = document.getElementById('overlayTitle');
+  const overlayText = document.getElementById('overlayText');
+  const overlayBtn = document.getElementById('overlayBtn');
+  const levelSelectRow = document.getElementById('levelSelectRow');
+  const levelSelectInput = document.getElementById('levelSelect');
+  const levelLabel = document.getElementById('levelLabel');
+  const livesLabel = document.getElementById('livesLabel');
+  const coinsLabel = document.getElementById('coinsLabel');
+
+  const GRAVITY = 0.6;
+  const FRICTION = 0.82;
+  const MOVE_ACCEL = 0.9;
+  const MAX_SPEED = 5.5;
+  const JUMP_VELOCITY = -12.5;
+  const TOTAL_LEVELS = 100;
+
+  const PLAYER_MAX_HP = 100;
+  const PLAYER_INVINCIBLE_FRAMES = 55;
+  const PLAYER_SHOOT_COOLDOWN = 10;      // 6 shots per second
+  const BULLET_SPEED_PLAYER = 10;
+  const STOMP_DAMAGE = 3;
+  const HEART_HEAL = 25;
+  const AGGRO_RANGE = 540;     // mobs start hunting you inside this distance
+  const SHOOT_RANGE = 560;     // mobs only open fire inside this distance (and with a clear line of sight)
+
+  // ---------- SEEDED RNG + LEVEL GENERATION ----------
+  // (kept together so the level data can be tested outside the browser)
+  const BOSS_EVERY = 5;
+
+  function mulberry32(seed) {
+    return function () {
+      seed |= 0; seed = (seed + 0x6D2B79F5) | 0;
+      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function bgForLevel(n) {
+    const t = n / (TOTAL_LEVELS - 1);
+    const hue = 210 + t * 150;       // blue -> purple -> deep red
+    const light = 62 - t * 30;       // gets darker/moodier
+    return `hsl(${hue.toFixed(0)}, 55%, ${light.toFixed(0)}%)`;
+  }
+
+  // Boss arena: one long flat floor, two low ledges at the far left (high ground),
+  // the boss patrols the right side so the open middle is where the fight happens. The flag stays locked until the boss is dead.
+  function generateBossLevel(n) {
+    const tier = Math.min(20, (n + 1) / BOSS_EVERY * 1.25);   // boss strength: 1.25 (level 5) .. 20 (level 80 and beyond)
+    const arenaW = 1500, groundY = 400;
+    const bw = Math.round(110 + tier * 1.5);      // bosses grow bigger as you climb
+    const bh = Math.round(96 + tier);
+    const hp = Math.round(25 + tier * 6);                     // 31 .. 145
+    const boss = {
+      type: 'boss', tier,
+      x: 1100, y: groundY - bh, w: bw, h: bh,
+      range: [760, arenaW - 100],       // boss never comes left of x=760, so the middle of the arena is open ground
+      speed: 0.5 + tier * 0.03,
+      hp, maxHp: hp,
+      fireCooldown: Math.round(135 - tier * 1.8), // frames between volleys: 133 .. 99
+      fireTimer: 100,
+      spawnCooldown: Math.round(330 - tier * 9),  // frames between minion spawns: 321 .. 150
+      spawnTimer: 200,
+      maxMinions: 2 + Math.floor(tier / 5)        // 2 .. 6 alive at once
+    };
+    return {
+      name: `Level ${n + 1}`,
+      bossLevel: true,
+      tier,
+      width: arenaW,
+      bg: bgForLevel(n),
+      spawn: { x: 50, y: 300 },
+      platforms: [
+        { x: 0, y: groundY, w: arenaW, h: 50 },
+        { x: 120, y: 322, w: 130, h: 20 },        // 78px above ground (high ground, well behind the fight)
+        { x: 290, y: 302, w: 100, h: 20 }         // 98px above ground
+      ],
+      coins: [{ x: 185, y: 294 }, { x: 340, y: 274 }, { x: 600, y: 360 }],
+      spikes: [],
+      enemies: [boss],
+      goal: { x: arenaW - 80, y: groundY - 70, w: 40, h: 70 }
+    };
+  }
+
+  function generateLevel(n) {
+    if ((n + 1) % BOSS_EVERY === 0) return generateBossLevel(n);
+
+    const t = n / (TOTAL_LEVELS - 1); // 0 (easy) -> 1 (hardest): drives the level layout
+    const td = Math.min(1, n / 79);   // combat difficulty: maxed out from level 80 on
+    const rand = mulberry32(90000 + n * 7919 + 13);
+    const groundY = 400;
+
+    const platforms = [];
+    const spikes = [];
+    const coins = [];
+    const enemies = [];
+
+    // ---- Reachability rules (verified against the real physics) ----
+    // Jump peaks ~124px high and clears ~165px horizontally at running speed, so:
+    //  * gaps never exceed MAX_GAP and are never back-to-back
+    //  * floating platforms sit 75-100px above the ground they hover over
+    //  * nothing hangs over / sits on the takeoff and landing zones next to a gap
+    const MAX_GAP = 140;
+    const MIN_GAP = 45;
+    const GAP_MARGIN = 70;     // clear zone next to a gap
+    const segMin = 190, segMax = 270;
+    const gapChance = 0.10 + t * 0.30;
+    const gapExtra = 30 + t * 65;
+    const spikeChance = 0.12 + t * 0.30;
+    const floatingChance = 0.30 + t * 0.30;
+    const enemyChance = 0.20 + t * 0.45;
+    const shooterChance = 0.10 + td * 0.60;
+    const targetWidth = 950 + t * 2500;
+
+    // Every mob shoots. Higher levels = more HP, faster movement, faster fire rate.
+    //  grunt   : chases you down, rushes into melee range, shoots slowly
+    //  shooter : keeps its distance, shoots fast
+    function addEnemy(ex, ey, minX, maxX) {
+      const isShooter = rand() < shooterChance;
+      const hp = isShooter ? 3 + Math.floor(td * 18) : 2 + Math.floor(td * 12);
+      enemies.push({
+        x: ex, y: ey, w: 32, h: 32,
+        range: [minX, maxX],                      // the platform edges it can walk between
+        speed: isShooter ? (0.7 + rand() * 0.5 + td * 0.8) : (1.0 + rand() * 0.8 + td * 1.3),
+        type: isShooter ? 'shooter' : 'grunt',
+        hp, maxHp: hp,
+        fireCooldown: Math.round((isShooter ? 80 - td * 55 : 120 - td * 70) + rand() * 15),
+        fireTimer: 40 + Math.round(rand() * 60)
+      });
+    }
+
+    let x = 0;
+    let prevGap = false;
+    let firstMobSeg = null;     // remembered so every level is guaranteed at least one mob
+    for (let guard = 0; guard < 500; guard++) {
+      const segLen = segMin + rand() * (segMax - segMin);
+      const endX = x + segLen;
+      const isLast = endX > targetWidth;
+      // decide up-front whether a gap follows (never two gaps in a row, never before the end)
+      const gapAfter = !isLast && endX > 300 && rand() < gapChance;
+
+      platforms.push({ x, y: groundY, w: segLen, h: 50 });
+
+      // spikes: only on segments with no gap on either side, kept away from the edges
+      let segSpike = null;
+      if (x > 200 && !prevGap && !gapAfter && rand() < spikeChance) {
+        const spikeW = 30 + rand() * 35;
+        const spikeX = x + 60 + rand() * Math.max(1, segLen - 120 - spikeW);
+        segSpike = { x: spikeX, y: groundY - 20, w: spikeW, h: 20 };
+        spikes.push(segSpike);
+      }
+
+      // floating platform: low enough to jump onto, away from gap takeoff/landing zones
+      if (rand() < floatingChance) {
+        const leftM = x === 0 ? 150 : (prevGap ? GAP_MARGIN : 20);   // keep the spawn area clear
+        const rightM = gapAfter ? GAP_MARGIN : 20;
+        const avail = segLen - leftM - rightM;
+        if (avail >= 90) {
+          const fw = Math.min(90 + rand() * 50, avail);
+          const fx = x + leftM + rand() * (avail - fw);
+          const fy = groundY - 75 - rand() * 25;   // 75-100px above the ground
+          platforms.push({ x: fx, y: fy, w: fw, h: 20 });
+          if (rand() < 0.7) coins.push({ x: fx + fw / 2, y: fy - 28 });
+          if (rand() < enemyChance * 0.5) {
+            addEnemy(fx + 10, fy - 32, fx + 2, fx + fw - 2);
+          }
+        }
+      }
+
+      if (x > 320 && !firstMobSeg) firstMobSeg = { x, segLen };
+      if (x > 320 && rand() < enemyChance) {
+        addEnemy(x + 20, groundY - 32, x + 4, x + segLen - 4);
+      }
+
+      if (rand() < 0.5) {
+        const cx = x + segLen / 2;
+        // a coin over a spike hovers at jump height instead, so you grab it mid-leap while clearing the spike
+        const overSpike = segSpike && segSpike.x < cx + 14 && segSpike.x + segSpike.w > cx - 14;
+        coins.push({ x: cx, y: overSpike ? groundY - 85 : groundY - 40 });
+      }
+
+      x = endX;
+      if (isLast) break;
+      if (gapAfter) {
+        x += Math.min(MAX_GAP, MIN_GAP + rand() * gapExtra);
+        prevGap = true;
+      } else {
+        prevGap = false;
+      }
+    }
+
+    if (enemies.length === 0 && firstMobSeg) {
+      addEnemy(firstMobSeg.x + 20, groundY - 32, firstMobSeg.x + 4, firstMobSeg.x + firstMobSeg.segLen - 4);
+    }
+
+    // late levels: extra mobs crowd the ground (separate RNG stream, so level layouts never change)
+    const swarm = mulberry32(777 + n * 31);
+    for (const p of platforms) {
+      if (p.y !== groundY || p.x < 320 || swarm() >= td * 0.75) continue;
+      const isShooter = swarm() < 0.35 + td * 0.5;
+      const hp = isShooter ? 3 + Math.floor(td * 18) : 2 + Math.floor(td * 12);
+      enemies.push({
+        x: p.x + 30 + swarm() * Math.max(1, p.w - 92), y: groundY - 32, w: 32, h: 32,
+        range: [p.x + 4, p.x + p.w - 4],
+        speed: isShooter ? (0.7 + swarm() * 0.5 + td * 0.8) : (1.0 + swarm() * 0.8 + td * 1.3),
+        type: isShooter ? 'shooter' : 'grunt', hp, maxHp: hp,
+        fireCooldown: Math.round((isShooter ? 80 - td * 55 : 120 - td * 70) + swarm() * 15),
+        fireTimer: 40 + Math.round(swarm() * 60)
+      });
+    }
+
+    // a steadily rising minimum number of mobs, so a lucky roll can't make a later level easier
+    const segs = platforms.filter(p => p.y === groundY && p.x >= 320);
+    for (let k = 0; segs.length && k < 60 && enemies.length < 1 + Math.floor(td * 10); k++) {
+      const p = segs[Math.floor(swarm() * segs.length)];
+      const isShooter = swarm() < 0.35 + td * 0.5;
+      const hp = isShooter ? 3 + Math.floor(td * 18) : 2 + Math.floor(td * 12);
+      enemies.push({
+        x: p.x + 30 + swarm() * Math.max(1, p.w - 92), y: groundY - 32, w: 32, h: 32,
+        range: [p.x + 4, p.x + p.w - 4],
+        speed: isShooter ? (0.7 + swarm() * 0.5 + td * 0.8) : (1.0 + swarm() * 0.8 + td * 1.3),
+        type: isShooter ? 'shooter' : 'grunt', hp, maxHp: hp,
+        fireCooldown: Math.round((isShooter ? 80 - td * 55 : 120 - td * 70) + swarm() * 15),
+        fireTimer: 40 + Math.round(swarm() * 60)
+      });
+    }
+
+    const finalLen = 240;
+    platforms.push({ x, y: groundY, w: finalLen, h: 50 });
+    const goal = { x: x + finalLen - 60, y: groundY - 70, w: 40, h: 70 };
+
+    return {
+      name: `Level ${n + 1}`,
+      width: x + finalLen + 40,
+      bg: bgForLevel(n),
+      spawn: { x: 50, y: 300 },
+      platforms, coins, spikes, enemies, goal
+    };
+  }
+
+  const LEVELS = [];
+  for (let i = 0; i < TOTAL_LEVELS; i++) LEVELS.push(generateLevel(i));
+
+  // ---------- GAME STATE ----------
+  let state = 'menu'; // menu, playing, levelComplete, gameOver, win
+  let currentLevelIndex = 0;
+  let lives = 3;
+  let totalCoins = 0;
+  let camX = 0;
+  let aborted = false;      // set when the level was reset mid-frame (player died)
+  const keys = {};
+
+  let player, level, coinsCollected;
+  let playerBullets = [];
+  let enemyBullets = [];
+  let hearts = [];
+
+  // difficulty 0..1 for the level currently being played
+  function tNow() { return Math.min(1, currentLevelIndex / 79); }   // maxed out from level 80 on
+  // mob stats that scale with the level (all mobs get tougher and meaner as you climb)
+  function mobBulletSpeed()   { return 3 + tNow() * 3.8; }              // 3.0 -> 6.8 px/frame (the player runs at ~4.1)
+  function mobBulletDamage()  { return PLAYER_MAX_HP / 5; }             // every gun hit takes 1/5 of your max HP
+  function mobContactDamage() { return Math.round(15 + tNow() * 20); }  // 15 -> 35
+  function aimError()         { return 0.22 - tNow() * 0.20; }          // radians of inaccuracy; they aim better later
+
+  function freshPlayer() {
+    return {
+      x: level.spawn.x, y: level.spawn.y,
+      w: 30, h: 40,
+      vx: 0, vy: 0,
+      onGround: false,
+      facing: 1,
+      hp: PLAYER_MAX_HP,
+      invincible: 0,
+      shootCooldown: 0
+    };
+  }
+
+  function resetPlayerToSpawn() {
+    player = freshPlayer();
+    camX = 0;
+    playerBullets = [];
+    enemyBullets = [];
+  }
+
+  function loadLevel(index) {
+    level = JSON.parse(JSON.stringify(LEVELS[index]));
+    level.enemyStates = level.enemies.map(e => ({ ...e, dir: 1, facing: 1, flash: 0 }));
+    level.bossDefeated = false;
+    level.bannerTimer = 0;
+    coinsCollected = new Array(level.coins.length).fill(false);
+    hearts = [];
+    resetPlayerToSpawn();
+  }
+
+  function startGame() {
+    let chosen = parseInt(levelSelectInput.value, 10);
+    if (isNaN(chosen) || chosen < 1) chosen = 1;
+    if (chosen > TOTAL_LEVELS) chosen = TOTAL_LEVELS;
+    currentLevelIndex = chosen - 1;
+    lives = 3;
+    totalCoins = 0;
+    loadLevel(currentLevelIndex);
+    state = 'playing';
+    hideOverlay();
+    updateHud();
+  }
+
+  function nextLevel() {
+    currentLevelIndex++;
+    if (currentLevelIndex >= TOTAL_LEVELS) {
+      state = 'win';
+      showOverlay('You Win!', `You beat all ${TOTAL_LEVELS} levels, including all ${TOTAL_LEVELS / BOSS_EVERY} bosses, with ${totalCoins} coins collected. Incredible run!`, 'Play Again', true);
+      return;
+    }
+    loadLevel(currentLevelIndex);
+    state = 'playing';
+    updateHud();
+  }
+
+  function restartLevel() {
+    loadLevel(currentLevelIndex);
+    state = 'playing';
+    updateHud();
+  }
+
+  function loseLife() {
+    aborted = true;
+    lives--;
+    if (lives <= 0) {
+      state = 'gameOver';
+      showOverlay('Game Over', `You reached ${level.name} with ${totalCoins} coins. Try again?`, 'Restart Game', true);
+      return;
+    }
+    restartLevel();
+  }
+
+  function updateHud() {
+    levelLabel.textContent = `Level ${currentLevelIndex + 1}/${TOTAL_LEVELS}` + (level && level.bossLevel ? '  \u2605 BOSS' : '');
+    livesLabel.textContent = `Lives: ${lives}`;
+    coinsLabel.textContent = `Coins: ${totalCoins}`;
+  }
+
+  function showOverlay(title, text, btnText, showLevelSelect) {
+    overlayTitle.textContent = title;
+    overlayText.textContent = text;
+    overlayBtn.textContent = btnText;
+    levelSelectRow.style.display = showLevelSelect ? 'flex' : 'none';
+    if (showLevelSelect) levelSelectInput.value = 1;
+    overlay.style.display = 'flex';
+  }
+  function hideOverlay() { overlay.style.display = 'none'; }
+
+  overlayBtn.addEventListener('click', () => {
+    if (state === 'menu' || state === 'gameOver' || state === 'win') {
+      startGame();
+    } else if (state === 'levelComplete') {
+      nextLevel();
+      if (state === 'playing') hideOverlay();
+    }
+  });
+
+  // ---------- INPUT ----------
+  window.addEventListener('keydown', e => {
+    keys[e.code] = true;
+    if (e.code === 'KeyR' && state === 'playing') restartLevel();
+    if (['Space', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'KeyF'].includes(e.code)) e.preventDefault();
+  });
+  window.addEventListener('keyup', e => { keys[e.code] = false; });
+
+  function rectsOverlap(a, b) {
+    return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y;
+  }
+
+  // clear line between two points? (platforms block shots and sight)
+  function hasLOS(ax, ay, bx, by) {
+    const dx = bx - ax, dy = by - ay;
+    const steps = Math.ceil(Math.hypot(dx, dy) / 8);
+    for (let i = 1; i < steps; i++) {
+      const px = ax + dx * i / steps, py = ay + dy * i / steps;
+      for (const p of level.platforms) {
+        if (px > p.x && px < p.x + p.w && py > p.y && py < p.y + p.h) return false;
+      }
+    }
+    return true;
+  }
+
+  function spawnPlayerBullet() {
+    playerBullets.push({
+      x: player.facing > 0 ? player.x + player.w : player.x - 10,
+      y: player.y + player.h / 2 - 3,
+      w: 10, h: 6,
+      vx: BULLET_SPEED_PLAYER * player.facing
+    });
+  }
+
+  // every enemy bullet is AIMED at the player (not just fired sideways)
+  function fireBullet(src, speed, dmg, r, color, err, angleOffset) {
+    const sx = src.x + src.w / 2, sy = src.y + src.h / 2;
+    // from level ~30 they lead their shots: they aim where you are running TO, not where you are
+    const lead = Math.max(0, tNow() - 0.3) * 1.4;
+    const flight = Math.hypot(player.x + player.w / 2 - sx, player.y + player.h / 2 - sy) / speed;
+    const tx = player.x + player.w / 2 + player.vx * flight * lead, ty = player.y + player.h / 2;
+    const a = Math.atan2(ty - sy, tx - sx) + (Math.random() * 2 - 1) * err + angleOffset;
+    enemyBullets.push({
+      x: sx - r, y: sy - r, w: 2 * r, h: 2 * r,
+      vx: Math.cos(a) * speed, vy: Math.sin(a) * speed,
+      dmg, r, color
+    });
+  }
+
+  function damagePlayer(amount, fromX) {
+    if (player.invincible > 0) return;
+    player.hp -= amount;
+    player.invincible = PLAYER_INVINCIBLE_FRAMES;
+    player.vx = (player.x + player.w / 2 < fromX) ? -6 : 6;
+    player.vy = -5;
+    if (player.hp <= 0) { player.hp = 0; loseLife(); }
+  }
+
+  function hitEnemy(e, dmg) {
+    e.hp -= dmg;
+    e.flash = 5;
+  }
+
+  // ---------- ENEMY AI ----------
+  function updateMob(e) {
+    const pcx = player.x + player.w / 2, pcy = player.y + player.h / 2;
+    const ecx = e.x + e.w / 2, ecy = e.y + e.h / 2;
+    const dx = pcx - ecx;
+    const dist = Math.hypot(dx, pcy - ecy);
+    const hunting = e.type === 'minion' || dist < AGGRO_RANGE;
+
+    if (hunting) {
+      e.facing = dx >= 0 ? 1 : -1;
+      let move = 0;
+      if (e.type === 'shooter') {
+        // kite: close in to firing distance, back off if you get too close
+        if (Math.abs(dx) > 260) move = e.facing;
+        else if (Math.abs(dx) < 150) move = -e.facing;
+      } else if (Math.abs(dx) > 10) {
+        move = e.facing;               // grunts & minions rush you
+      }
+      e.x += move * e.speed;
+    } else {
+      e.x += e.speed * 0.8 * e.dir;    // idle patrol
+      e.facing = e.dir;
+    }
+    if (e.x < e.range[0]) { e.x = e.range[0]; e.dir = 1; }
+    if (e.x + e.w > e.range[1]) { e.x = e.range[1] - e.w; e.dir = -1; }
+
+    if (e.fireTimer > 0) e.fireTimer--;
+    if (hunting && e.fireTimer <= 0 && dist < SHOOT_RANGE && hasLOS(ecx, ecy, pcx, pcy)) {
+      const dmg = mobBulletDamage();
+      fireBullet(e, mobBulletSpeed(), dmg, 5, '#ff6b6b', aimError(), 0);
+      e.fireTimer = e.fireCooldown;
+    }
+  }
+
+  function makeMinion(boss) {
+    const tier = boss.tier;
+    const hp = 1 + Math.floor(tier / 5);
+    const side = Math.random() < 0.5 ? -1 : 1;
+    let mx = boss.x + boss.w / 2 + side * (boss.w / 2 + 10) - 12;
+    mx = Math.max(6, Math.min(level.width - 30, mx));
+    return {
+      type: 'minion', x: mx, y: 400 - 24, w: 24, h: 24,
+      range: [4, level.width - 4],
+      speed: 1.4 + tier * 0.05,
+      hp, maxHp: hp,
+      fireCooldown: Math.max(60, Math.round(130 - tier * 3.5)),
+      fireTimer: 60,
+      dir: 1, facing: 1, flash: 0
+    };
+  }
+
+  function updateBoss(e, spawned) {
+    const dx = (player.x + player.w / 2) - (e.x + e.w / 2);
+    e.facing = dx >= 0 ? 1 : -1;
+    const enraged = e.hp <= e.maxHp * 0.5;     // below half health: faster everything
+    const mul = enraged ? 0.8 : 1;
+    const sp = e.speed * (enraged ? 1.5 : 1);
+
+    if (Math.abs(dx) > 70) e.x += (dx > 0 ? 1 : -1) * sp;
+    if (e.x < e.range[0]) e.x = e.range[0];
+    if (e.x + e.w > e.range[1]) e.x = e.range[1] - e.w;
+
+    // aimed fan of bullets: 2 at the start, up to 6 on the last boss
+    if (e.fireTimer > 0) e.fireTimer--;
+    else {
+      const n = e.tier < 10 ? 2 : 3;               // fan size: 2 bullets early, 3 from level 50 on
+      const bulletSpeed = 3 + tNow() * 2.5;          // 3.0 .. 5.5 px/frame
+      for (let k = 0; k < n; k++) {
+        fireBullet(e, bulletSpeed, mobBulletDamage(), 8, '#ff9f1c', 0.04, (k - (n - 1) / 2) * 0.2);
+      }
+      e.fireTimer = Math.round(e.fireCooldown * mul);
+    }
+
+    // summon minions up to the cap
+    if (e.spawnTimer > 0) e.spawnTimer--;
+    else {
+      let alive = spawned.length;
+      for (const m of level.enemyStates) if (m.type === 'minion') alive++;
+      if (alive < e.maxMinions) spawned.push(makeMinion(e));
+      e.spawnTimer = Math.round(e.spawnCooldown * mul);
+    }
+  }
+
+  const DROP_CHANCE = { grunt: 0.25, shooter: 0.30, minion: 0.30 };
+
+  function dropHeart(cx, bottomY) {
+    hearts.push({ x: cx - 8, y: bottomY - 16, w: 16, h: 16 });
+  }
+
+  // remove dead enemies, drop hearts, handle boss death
+  function reapDead() {
+    let bossDied = false;
+    const survivors = [];
+    for (const e of level.enemyStates) {
+      if (e.hp > 0) { survivors.push(e); continue; }
+      if (e.type === 'boss') {
+        bossDied = true;
+        dropHeart(e.x + e.w / 2 - 22, e.y + e.h);
+        dropHeart(e.x + e.w / 2 + 22, e.y + e.h);
+      } else if (Math.random() < (DROP_CHANCE[e.type] || 0)) {
+        dropHeart(e.x + e.w / 2, e.y + e.h);
+      }
+    }
+    level.enemyStates = survivors;
+    if (bossDied) {
+      level.bossDefeated = true;
+      level.bannerTimer = 200;
+      level.enemyStates = level.enemyStates.filter(m => m.type !== 'minion');  // minions die with the boss
+      enemyBullets = [];
+    }
+  }
+
+  // ---------- UPDATE ----------
+  function update() {
+    if (state !== 'playing') return;
+    aborted = false;
+
+    const left = keys['ArrowLeft'] || keys['KeyA'];
+    const right = keys['ArrowRight'] || keys['KeyD'];
+    const jump = keys['Space'] || keys['ArrowUp'] || keys['KeyW'];
+    const shoot = keys['KeyF'];
+
+    if (left) { player.vx -= MOVE_ACCEL; player.facing = -1; }
+    if (right) { player.vx += MOVE_ACCEL; player.facing = 1; }
+    player.vx *= FRICTION;
+    if (player.vx > MAX_SPEED) player.vx = MAX_SPEED;
+    if (player.vx < -MAX_SPEED) player.vx = -MAX_SPEED;
+
+    if (jump && player.onGround) {
+      player.vy = JUMP_VELOCITY;
+      player.onGround = false;
+    }
+
+    if (player.shootCooldown > 0) player.shootCooldown--;
+    if (shoot && player.shootCooldown <= 0) {
+      spawnPlayerBullet();
+      player.shootCooldown = PLAYER_SHOOT_COOLDOWN;
+    }
+    if (player.invincible > 0) player.invincible--;
+    if (level.bannerTimer > 0) level.bannerTimer--;
+
+    player.vy += GRAVITY;
+    if (player.vy > 15) player.vy = 15;
+
+    // horizontal move & resolve
+    player.x += player.vx;
+    for (const p of level.platforms) {
+      if (rectsOverlap(player, p)) {
+        if (player.vx > 0) player.x = p.x - player.w;
+        else if (player.vx < 0) player.x = p.x + p.w;
+        player.vx = 0;
+      }
+    }
+
+    // vertical move & resolve
+    player.onGround = false;
+    player.y += player.vy;
+    for (const p of level.platforms) {
+      if (rectsOverlap(player, p)) {
+        if (player.vy > 0) {
+          player.y = p.y - player.h;
+          player.vy = 0;
+          player.onGround = true;
+        } else if (player.vy < 0) {
+          player.y = p.y + p.h;
+          player.vy = 0;
+        }
+      }
+    }
+
+    if (player.x < 0) player.x = 0;
+    if (player.x + player.w > level.width) player.x = level.width - player.w;
+
+    if (player.y > H + 100) { loseLife(); return; }
+
+    for (const s of (level.spikes || [])) {
+      if (rectsOverlap(player, s)) { loseLife(); return; }
+    }
+
+    // enemies: AI, contact damage, stomps
+    const spawned = [];
+    for (const e of level.enemyStates) {
+      if (e.flash > 0) e.flash--;
+      if (e.type === 'boss') updateBoss(e, spawned); else updateMob(e);
+
+      if (rectsOverlap(player, e)) {
+        const playerBottom = player.y + player.h;
+        if (player.vy > 0 && playerBottom - e.y < 20) {
+          hitEnemy(e, STOMP_DAMAGE);                       // stomp: big damage + bounce
+          player.vy = JUMP_VELOCITY * 0.6;
+          player.invincible = Math.max(player.invincible, 20);
+        } else {
+          const dmg = e.type === 'boss' ? Math.round(25 + e.tier * 1.2)
+                    : e.type === 'minion' ? Math.round(mobContactDamage() * 0.7)
+                    : mobContactDamage();
+          damagePlayer(dmg, e.x + e.w / 2);
+          if (aborted) return;
+        }
+      }
+    }
+    if (spawned.length) level.enemyStates.push(...spawned);
+    reapDead();
+
+    // player bullets: move, hit enemies / platforms, cull
+    for (const b of playerBullets) {
+      b.x += b.vx;
+      for (const e of level.enemyStates) {
+        if (b.hit) break;
+        if (rectsOverlap(b, e)) { hitEnemy(e, 1); b.hit = true; }
+      }
+      if (!b.hit) {
+        for (const p of level.platforms) {
+          if (rectsOverlap(b, p)) { b.hit = true; break; }
+        }
+      }
+    }
+    playerBullets = playerBullets.filter(b => !b.hit && b.x > camX - 200 && b.x < camX + W + 200);
+    reapDead();
+
+    // enemy bullets: move (any direction), hit player / platforms, cull
+    for (const b of enemyBullets) {
+      b.x += b.vx; b.y += b.vy;
+      if (!b.hit && rectsOverlap(b, player)) {
+        b.hit = true;
+        damagePlayer(b.dmg, b.x);
+        if (aborted) return;
+      }
+      if (!b.hit) {
+        for (const p of level.platforms) {
+          if (rectsOverlap(b, p)) { b.hit = true; break; }
+        }
+      }
+    }
+    enemyBullets = enemyBullets.filter(b => !b.hit && b.x > camX - 500 && b.x < camX + W + 500 && b.y > -300 && b.y < H + 300);
+
+    // heart pickups
+    hearts = hearts.filter(h => {
+      if (rectsOverlap(player, h)) {
+        player.hp = Math.min(PLAYER_MAX_HP, player.hp + HEART_HEAL);
+        return false;
+      }
+      return true;
+    });
+
+    // coins
+    level.coins.forEach((c, i) => {
+      if (coinsCollected[i]) return;
+      const coinRect = { x: c.x - 10, y: c.y - 10, w: 20, h: 20 };
+      if (rectsOverlap(player, coinRect)) {
+        coinsCollected[i] = true;
+        totalCoins++;
+        updateHud();
+      }
+    });
+
+    // goal (locked on boss levels until the boss is dead)
+    const goalLocked = level.bossLevel && !level.bossDefeated;
+    if (!goalLocked && rectsOverlap(player, level.goal)) {
+      state = 'levelComplete';
+      const isLast = currentLevelIndex === TOTAL_LEVELS - 1;
+      showOverlay(
+        level.bossLevel ? 'Boss Defeated!' : 'Level Complete!',
+        `You collected ${coinsCollected.filter(Boolean).length}/${level.coins.length} coins on ${level.name}.`,
+        isLast ? 'Finish' : 'Next Level',
+        false
+      );
+    }
+
+    camX = player.x - W / 2 + player.w / 2;
+    const bossNow = level.bossLevel ? level.enemyStates.find(e => e.type === 'boss') : null;
+    if (bossNow) {
+      camX = (player.x + bossNow.x + bossNow.w / 2) / 2 - W / 2;                       // frame both of you
+      camX = Math.max(player.x + player.w + 80 - W, Math.min(player.x - 80, camX));  // player always stays on screen
+    }
+    if (camX < 0) camX = 0;
+    if (camX > level.width - W) camX = level.width - W;
+  }
+
+  // ---------- DRAW ----------
+  function rrect(x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+
+  function drawHealthBar(cx, topY, widthPx, hp, maxHp, h) {
+    h = h || 6;
+    const x = cx - widthPx / 2;
+    ctx.fillStyle = 'rgba(0,0,0,0.55)';
+    ctx.fillRect(x - 1, topY - 1, widthPx + 2, h + 2);
+    ctx.fillStyle = '#444';
+    ctx.fillRect(x, topY, widthPx, h);
+    const frac = Math.max(0, hp / maxHp);
+    ctx.fillStyle = frac > 0.5 ? '#2ecc71' : (frac > 0.25 ? '#f39c12' : '#e74c3c');
+    ctx.fillRect(x, topY, widthPx * frac, h);
+  }
+
+  function drawMob(e) {
+    const fl = e.flash > 0;
+    const colors = { grunt: '#8e44ad', shooter: '#d35400', minion: '#16a085' };
+    ctx.fillStyle = fl ? '#ffffff' : colors[e.type];
+    ctx.fillRect(e.x, e.y, e.w, e.h);
+
+    // every mob carries a gun on the side it's facing
+    const gunLen = e.type === 'shooter' ? 16 : 11;
+    const gx = e.facing > 0 ? e.x + e.w - 2 : e.x - gunLen + 2;
+    ctx.fillStyle = '#2d2d2d';
+    ctx.fillRect(gx, e.y + e.h * 0.5 - 3, gunLen, 6);
+
+    // angry eyes that look at you
+    const eyeW = e.type === 'minion' ? 5 : 6;
+    const e1 = e.x + e.w * 0.2, e2 = e.x + e.w * 0.62;
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(e1, e.y + e.h * 0.22, eyeW, eyeW);
+    ctx.fillRect(e2, e.y + e.h * 0.22, eyeW, eyeW);
+    ctx.fillStyle = '#111';
+    ctx.fillRect(e1 + 2 + e.facing, e.y + e.h * 0.22 + 1, 2, 3);
+    ctx.fillRect(e2 + 2 + e.facing, e.y + e.h * 0.22 + 1, 2, 3);
+    ctx.strokeStyle = '#111';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(e1 - 1, e.y + e.h * 0.22 - 3); ctx.lineTo(e1 + eyeW + 1, e.y + e.h * 0.22);
+    ctx.moveTo(e2 + eyeW + 1, e.y + e.h * 0.22 - 3); ctx.lineTo(e2 - 1, e.y + e.h * 0.22);
+    ctx.stroke();
+
+    const bw = Math.max(30, e.w);
+    drawHealthBar(e.x + e.w / 2, e.y - 12, bw, e.hp, e.maxHp, 6);
+  }
+
+  function drawBoss(e) {
+    const fl = e.flash > 0;
+    const enraged = e.hp <= e.maxHp * 0.5;
+    const body = fl ? '#ffffff' : (enraged ? '#9b1b1b' : '#6b1414');
+
+    // horns
+    ctx.fillStyle = fl ? '#ffffff' : '#e8d9b0';
+    ctx.beginPath();
+    ctx.moveTo(e.x + e.w * 0.08, e.y + 8); ctx.lineTo(e.x + e.w * 0.02, e.y - 24); ctx.lineTo(e.x + e.w * 0.26, e.y + 4);
+    ctx.moveTo(e.x + e.w * 0.92, e.y + 8); ctx.lineTo(e.x + e.w * 0.98, e.y - 24); ctx.lineTo(e.x + e.w * 0.74, e.y + 4);
+    ctx.fill();
+
+    // big fat body + belly
+    ctx.fillStyle = body;
+    rrect(e.x, e.y, e.w, e.h, 24);
+    ctx.fill();
+    ctx.fillStyle = fl ? '#ffffff' : '#a63a3a';
+    rrect(e.x + e.w * 0.16, e.y + e.h * 0.5, e.w * 0.68, e.h * 0.46, 18);
+    ctx.fill();
+
+    // cannon on the side it's facing
+    ctx.fillStyle = '#2d2d2d';
+    const cx = e.facing > 0 ? e.x + e.w - 6 : e.x - 22;
+    ctx.fillRect(cx, e.y + e.h * 0.42, 28, 14);
+
+    // eyes
+    const ey = e.y + e.h * 0.2, ew = e.w * 0.18, eh = e.h * 0.15;
+    const ex1 = e.x + e.w * 0.24, ex2 = e.x + e.w * 0.58;
+    ctx.fillStyle = '#fff';
+    ctx.fillRect(ex1, ey, ew, eh);
+    ctx.fillRect(ex2, ey, ew, eh);
+    ctx.fillStyle = enraged ? '#ffe600' : '#d00000';
+    const pw = ew * 0.42;
+    ctx.fillRect(ex1 + ew * 0.29 + e.facing * 3, ey + eh * 0.2, pw, eh * 0.6);
+    ctx.fillRect(ex2 + ew * 0.29 + e.facing * 3, ey + eh * 0.2, pw, eh * 0.6);
+    ctx.strokeStyle = '#111';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(ex1 - 3, ey - 6); ctx.lineTo(ex1 + ew + 2, ey + 2);
+    ctx.moveTo(ex2 + ew + 3, ey - 6); ctx.lineTo(ex2 - 2, ey + 2);
+    ctx.stroke();
+
+    // mouth with teeth
+    const mx = e.x + e.w * 0.28, my = e.y + e.h * 0.58, mw = e.w * 0.44, mh = e.h * 0.14;
+    ctx.fillStyle = '#1a0505';
+    ctx.fillRect(mx, my, mw, mh);
+    ctx.fillStyle = '#fff';
+    const teeth = 5, tw = mw / teeth;
+    for (let i = 0; i < teeth; i++) {
+      ctx.beginPath();
+      ctx.moveTo(mx + i * tw, my); ctx.lineTo(mx + i * tw + tw / 2, my + mh * 0.7); ctx.lineTo(mx + (i + 1) * tw, my);
+      ctx.fill();
+    }
+
+    drawHealthBar(e.x + e.w / 2, e.y - 40, e.w, e.hp, e.maxHp, 10);
+    ctx.fillStyle = '#fff';
+    ctx.font = 'bold 12px Arial';
+    ctx.textAlign = 'center';
+    ctx.fillText('BOSS', e.x + e.w / 2, e.y - 45);
+    ctx.textAlign = 'left';
+  }
+
+  function draw() {
+    ctx.fillStyle = level ? level.bg : '#6ec6ff';
+    ctx.fillRect(0, 0, W, H);
+    if (!level) return;
+
+    ctx.save();
+    ctx.translate(-camX, 0);
+
+    ctx.fillStyle = 'rgba(255,255,255,0.12)';
+    for (let i = 0; i < level.width; i += 300) {
+      ctx.beginPath();
+      ctx.ellipse(i + 150, 420, 160, 60, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    for (const p of level.platforms) {
+      ctx.fillStyle = '#7a4f24';
+      ctx.fillRect(p.x, p.y, p.w, p.h);
+      ctx.fillStyle = '#4caf50';
+      ctx.fillRect(p.x, p.y, p.w, 8);
+    }
+
+    ctx.fillStyle = '#c0392b';
+    for (const s of (level.spikes || [])) {
+      const count = Math.max(1, Math.floor(s.w / 20));
+      const sw = s.w / count;
+      for (let i = 0; i < count; i++) {
+        ctx.beginPath();
+        ctx.moveTo(s.x + i * sw, s.y + s.h);
+        ctx.lineTo(s.x + i * sw + sw / 2, s.y);
+        ctx.lineTo(s.x + i * sw + sw, s.y + s.h);
+        ctx.closePath();
+        ctx.fill();
+      }
+    }
+
+    level.coins.forEach((c, i) => {
+      if (coinsCollected && coinsCollected[i]) return;
+      ctx.fillStyle = '#ffd700';
+      ctx.beginPath();
+      ctx.arc(c.x, c.y, 10, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = '#b8860b';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    });
+
+    // heart pickups
+    ctx.font = 'bold 20px Arial';
+    ctx.textAlign = 'center';
+    for (const h of hearts) {
+      ctx.fillStyle = '#ff4d6d';
+      ctx.fillText('\u2665', h.x + h.w / 2, h.y + 16);
+    }
+    ctx.textAlign = 'left';
+
+    // goal flag (grey + "LOCKED" until the boss is dead)
+    const g = level.goal;
+    const locked = level.bossLevel && !level.bossDefeated;
+    ctx.fillStyle = '#888';
+    ctx.fillRect(g.x, g.y, 6, g.h);
+    ctx.fillStyle = locked ? '#666' : '#f1c40f';
+    ctx.beginPath();
+    ctx.moveTo(g.x + 6, g.y);
+    ctx.lineTo(g.x + 40, g.y + 12);
+    ctx.lineTo(g.x + 6, g.y + 24);
+    ctx.closePath();
+    ctx.fill();
+    if (locked) {
+      ctx.fillStyle = '#fff';
+      ctx.font = 'bold 11px Arial';
+      ctx.textAlign = 'center';
+      ctx.fillText('LOCKED', g.x + 3, g.y - 6);
+      ctx.textAlign = 'left';
+    }
+
+    // enemies
+    for (const e of (level.enemyStates || [])) {
+      if (e.type === 'boss') drawBoss(e); else drawMob(e);
+    }
+
+    // bullets
+    ctx.fillStyle = '#fff59d';
+    for (const b of playerBullets) ctx.fillRect(b.x, b.y, b.w, b.h);
+    for (const b of enemyBullets) {
+      ctx.fillStyle = b.color;
+      ctx.beginPath();
+      ctx.arc(b.x + b.r, b.y + b.r, b.r, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(0,0,0,0.55)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+    }
+
+    // player
+    if (player) {
+      const flashHidden = player.invincible > 0 && Math.floor(player.invincible / 4) % 2 === 0;
+      if (!flashHidden) {
+        ctx.fillStyle = '#e74c3c';
+        ctx.fillRect(player.x, player.y, player.w, player.h);
+        ctx.fillStyle = '#fff';
+        const eyeX = player.facing > 0 ? player.x + player.w - 10 : player.x + 4;
+        ctx.fillRect(eyeX, player.y + 8, 6, 6);
+      }
+      drawHealthBar(player.x + player.w / 2, player.y - 14, 34, player.hp, PLAYER_MAX_HP, 6);
+    }
+
+    ctx.restore();
+
+    // screen-space boss banner / big health bar
+    if (level.bossLevel) {
+      const boss = (level.enemyStates || []).find(e => e.type === 'boss');
+      ctx.textAlign = 'center';
+      if (boss) {
+        const bw = 360, bx = (W - bw) / 2, by = 62;
+        ctx.fillStyle = 'rgba(0,0,0,0.6)';
+        ctx.fillRect(bx - 2, by - 2, bw + 4, 16);
+        ctx.fillStyle = '#444';
+        ctx.fillRect(bx, by, bw, 12);
+        ctx.fillStyle = boss.hp <= boss.maxHp * 0.5 ? '#ff3b3b' : '#e67e22';
+        ctx.fillRect(bx, by, bw * Math.max(0, boss.hp / boss.maxHp), 12);
+        ctx.fillStyle = '#fff';
+        ctx.font = 'bold 13px Arial';
+        ctx.fillText(`BOSS  ${Math.max(0, Math.ceil(boss.hp))} / ${boss.maxHp}  \u2014 defeat it to unlock the flag`, W / 2, by - 6);
+      } else if (level.bannerTimer > 0) {
+        ctx.fillStyle = '#ffd700';
+        ctx.font = 'bold 26px Arial';
+        ctx.fillText('BOSS DEFEATED! Reach the flag \u2192', W / 2, 90);
+      }
+      ctx.textAlign = 'left';
+    }
+  }
+
+  function loop() {
+    update();
+    draw();
+    requestAnimationFrame(loop);
+  }
+
+  level = LEVELS[0];
+  draw();
+  loop();
+})();
+</script>
+</body>
+</html>
